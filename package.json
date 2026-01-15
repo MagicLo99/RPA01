@@ -1,0 +1,16 @@
+{
+  "name": "rpa01",
+  "version": "1.0.0",
+  "description": "Node.js VNC monitoring tool with screen capture and input simulation",
+  "main": "index.js",
+  "dependencies": {
+    "rfb2": "^0.2.0",
+    "pngjs": "^7.0.0",
+    "readline": "^1.3.0"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "",
+  "license": "MIT"
+}
